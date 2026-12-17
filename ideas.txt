@@ -1,0 +1,7 @@
+After finishing this during class time, they could have an assignment to do something different to practice the process once more on their own.
+
+Next experiences:
+
+* Service a simple html page
+* Service a simple form page to practice get and post
+* Do the same previous experiences using Express
